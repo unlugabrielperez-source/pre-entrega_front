@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecno Hardware | Tu Tienda de Computación</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">
+                <h1>Tecno <span>Hardware</span></h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#reseñas">Reseñas</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        
+        <section id="inicio" class="hero-section">
+            <div class="hero-content">
+                <h2>Potencia tu Setup Digital</h2>
+                <p>Encuentra los mejores componentes, procesadores y periféricos con la garantía que buscas.</p>
+                <a href="#productos" class="btn-primary">Ver Catálogo</a>
+            </div>
+            <div class="hero-media">
+                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Tecno Hardware Video" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section id="productos" class="products-section">
+            <div class="section-title">
+                <h2>Productos Destacados</h2>
+                <p>Equipos de alto rendimiento seleccionados para vos</p>
+            </div>
+            <div class="products-container">
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1587831990711-23ca6441447b?q=80&w=500" alt="Procesador de última generación">
+                    <div class="product-info">
+                        <h3>Procesador Top Tier</h3>
+                        <p class="price">$350.00</p>
+                        <button class="btn-card">Añadir al carrito</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?q=80&w=500" alt="Tarjeta Gráfica">
+                    <div class="product-info">
+                        <h3>Tarjeta Gráfica GPU</h3>
+                        <p class="price">$650.00</p>
+                        <button class="btn-card">Añadir al carrito</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?q=80&w=500" alt="Memoria RAM RGB">
+                    <div class="product-info">
+                        <h3>Memoria RAM 16GB RGB</h3>
+                        <p class="price">$85.00</p>
+                        <button class="btn-card">Añadir al carrito</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="reseñas" class="reviews-section">
+            <div class="section-title">
+                <h2>Lo que dicen nuestros clientes</h2>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-box box-1">
+                    <h4>"Excelente atención"</h4>
+                    <p>Compré los componentes para mi PC gamer y llegaron en perfectas condiciones al día siguiente. Muy recomendados.</p>
+                    <span>- Carlos R.</span>
+                </div>
+                <div class="review-box box-2">
+                    <h4>"Los mejores precios"</h4>
+                    <p>Estuve comparando varias tiendas y Tecno Hardware tiene los valores más competitivos del mercado actual.</p>
+                    <span>- Martina S.</span>
+                </div>
+                <div class="review-box box-3">
+                    <h4>"Soporte técnico impecable"</h4>
+                    <p>Me ayudaron a elegir la fuente de alimentación adecuada para mi placa de video de forma online. Un servicio de 10.</p>
+                    <span>- Javier M.</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact-section">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>¿Tienes dudas?</h2>
+                    <p>Escríbenos y un asesor técnico te responderá a la brevedad.</p>
+                </div>
+                <form action="https://formspree.io/f/TU_ID_FORMSPREE" method="POST" class="contact-form">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" name="name" required placeholder="Tu nombre">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico</label>
+                        <input type="email" id="email" name="email" required placeholder="tu@correo.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="message" rows="5" required placeholder="¿En qué podemos ayudarte?"></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Enviar Mensaje</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Tecno Hardware. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
